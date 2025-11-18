@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     body {
+        background-image: url("dbb40e2e0b3d842246143af09dce54a0.jpg");
+        background-size: 100%;
+     }
+     #gassy {
+        position: absolute;
+        margin-left: 550px;
+    margin-top: 200px;
+     }
+     @media (max-width: 600px) {
+    #gassy {
+        top: 20px;
+        left: -500px;
+        width: 150px;
+        height: 200px;
+        width: 400px;
+    }
+}
+    </style>
+</head>
+<body>
+    <h1 id="perdeu">CLIQUE O MAIS RÁPIDO POSSIVEL! TEMPO: <h1 id="tempoconta"></h1></h1>
+    <audio id="msc" src="incredible-gassy-phonk-remix.mp3"></audio>
+    <img id="gassy" onclick="danocontragassy()" src="OIP.jpg">
+    <audio id="morteum" src="audiocleaner_20251118_172618_file.mp3"></audio>
+    <script>
+        var perdeu = document.getElementById("perdeu")
+        var morte1 = document.getElementById("morteum")
+        var dano = 0
+        var gassy = document.getElementById("gassy")
+        tempo = 60
+        setInterval(() => {
+            var tempoconta = document.getElementById("tempoconta")
+            tempoconta.innerHTML = tempo
+            tempo--
+            if (tempo < 0 ) {
+                perdeu = true
+                if (perdeu) {
+                    window.location.href = "perdeeuu.html";
+                }
+                var perdeu = document.createElement("perdeu")
+                perdeu.innerHTML = "perdeu"
+                document.body.appendChild(perdeu)
+                tempo = 0
+        perdeu.remove()
+        }
+        }, 1000);
+        var msc = document.getElementById("msc")
+        function danocontragassy() {
+            msc.play()
+            dano++
+            if (dano === 20) {
+gassy.src = "logan-x-hulk-evil-v0-d3F4MHNuM3dnY2pmMSGnZn0ZIlbiWrwpIsbvBjGEERqwHm_SjhL62GMwCXn0.webp"
+                
+            }
+            if (dano === 200) {
+                gassy.src = "transferir.jpg"
+                
+            }
+            if (dano === 400) {
+            var ganhou = document.createElement("ganhou")
+            ganhou.innerHTML = "ganhou"
+           document.body.appendChild(ganhou)
+           gassy.src = "preview.mp4.jpg"
+        }
+            }
+    </script>
+
+
+</body>
+</html>
